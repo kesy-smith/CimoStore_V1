@@ -1,0 +1,8 @@
+{
+  "name": "CIMO STORE",
+  "description": "Une plateforme moderne et sécurisée pour l'achat d'iPhones et d'accessoires Apple authentiques.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
